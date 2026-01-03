@@ -1,0 +1,14 @@
+{
+  "name": "@sonvu989/ban-tho-go-gu-lao",
+  "version": "1.2.0",
+  "description": "Dữ liệu thông số kỹ thuật Bàn thờ Gỗ Gụ Lào và Vách ngăn CNC - Nghệ nhân Sơn Vũ Canh Nậu",
+  "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sonvu989/son-vu-phong-thuy-data"
+  },
+  "keywords": ["ban-tho", "go-gu-lao", "vach-ngan-cnc", "son-vu", "canh-nau"],
+  "author": "Nghe nhan Son Vu <admin@vach-ngan.com>",
+  "license": "MIT",
+  "homepage": "https://vach-ngan.com"
+}
